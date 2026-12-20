@@ -1,5 +1,9 @@
 # Rand-Q
 
+<p align="right">
+  <b>🇷🇺 RU</b> | <a href="README_en.md">🇺🇸 EN</a>
+</p>
+
 Генератор случайных поисковых запросов (Random Query). Веб-приложение, которое помогает найти неожиданные и нестандартные темы для поиска, вдохновения или развлечения.
 
 ![Static Badge](https://img.shields.io/badge/Kievsky332-Rand_Q-purple)
